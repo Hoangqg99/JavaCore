@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Amoudier/Amoudier.iml" filepath="$PROJECT_DIR$/Amoudier/Amoudier.iml" />
+      <module fileurl="file://$PROJECT_DIR$/cart/Cart.iml" filepath="$PROJECT_DIR$/cart/Cart.iml" />
       <module fileurl="file://$PROJECT_DIR$/JavaCore.iml" filepath="$PROJECT_DIR$/JavaCore.iml" />
+      <module fileurl="file://$PROJECT_DIR$/loop/loop.iml" filepath="$PROJECT_DIR$/loop/loop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/method/method.iml" filepath="$PROJECT_DIR$/method/method.iml" />
     </modules>
   </component>
 </project>
